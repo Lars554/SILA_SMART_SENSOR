@@ -1,0 +1,12 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "BusModule") (type "KiCad") (uri "${KIPRJMOD}/BusModule.pretty") (options "") (descr ""))
+	(lib (name "Espwaveshare") (type "KiCad") (uri "${KIPRJMOD}/Espwaveshare.pretty") (options "") (descr ""))
+	(lib (name "EspZigbee") (type "KiCad") (uri "${KIPRJMOD}/EspZigbee.pretty") (options "") (descr ""))
+	(lib (name "scd30") (type "KiCad") (uri "${KIPRJMOD}/scd30.pretty") (options "") (descr ""))
+	(lib (name "buckcanverter") (type "KiCad") (uri "${KIPRJMOD}/buckcanverter.pretty") (options "") (descr ""))
+	(lib (name "Waveshareesp") (type "KiCad") (uri "${KIPRJMOD}/Waveshareesp.pretty") (options "") (descr ""))
+	(lib (name "SCD30") (type "KiCad") (uri "${KIPRJMOD}/SCD30.pretty") (options "") (descr ""))
+	(lib (name "Buck_conv") (type "KiCad") (uri "${KIPRJMOD}/buckConv/Buck_conv.pretty") (options "") (descr ""))
+	(lib (name "Bus_Com") (type "KiCad") (uri "${KIPRJMOD}/Bus_Com/Bus_Com.pretty") (options "") (descr ""))
+)

@@ -11,8 +11,8 @@
 # aan de lijst "slaves" in de master.
 #
 # Pinnen:
-#   RS-485 (MAX3485): GPIO4 = TX (DI)  J1-3 | GPIO5 = RX (RO)  J1-4
-#                     GPIO6 = DE/RE    J1-5
+#   RS-485 (MAX485):  GPIO4 = RX (TXD module, via spanningsdeler) J1-3
+#                     GPIO5 = TX (RXD module) J1-4 | GPIO6 = EN J1-5
 #   SCD30:            GPIO8 = SCL      J1-9 | GPIO9 = SDA      J3-11
 #   mmWave:           GPIO18 = TX      J3-10 | GPIO19 = RX     J3-9
 #
@@ -44,11 +44,11 @@ uart:
   - id: rs485_uart
     baud_rate: 9600
     rx_pin:
-      number: GPIO5
+      number: GPIO4
       mode:
         input: true
         pullup: true
-    tx_pin: GPIO4
+    tx_pin: GPIO5
     flow_control_pin: GPIO6
 
   # =============================

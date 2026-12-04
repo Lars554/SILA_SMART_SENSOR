@@ -6,22 +6,22 @@ Sensoren per lokaal die CO2, temperatuur, luchtvochtigheid en aanwezigheid meten
 
 In elk lokaal hangt een **slave** (ESP32-S3) met een CO2-sensor (SCD30) en een aanwezigheidssensor (mmWave). Alle slaves hangen aan één kabel, de **RS-485-bus**.
 
-Een **master** vraagt de slaves om beurt hun metingen op en stuurt ze via wifi en MQTT naar **Home Assistant**. Daar verschijnt elk lokaal automatisch als apparaat, bv. *Lokaal P320*.
+Een **master** (Waveshare ESP32-P4-ETH) vraagt de slaves om beurt hun metingen op en stuurt ze via ethernet en MQTT naar **Home Assistant**. Daar verschijnt elk lokaal automatisch als apparaat, bv. *Lokaal P320*.
 
 ```
 [slave P320]   [slave P321]   [slave ...]
      |              |              |
 =========== RS-485-bus ============
      |
- [master] --wifi--> Home Assistant
+ [master] --ethernet--> Home Assistant
 ```
 
 ## Bestanden
 
-| Bestand       | Wat                 |
-|---------------|---------------------|
+| Bestand | Wat |
+|---|---|
 | `master.yaml` | Code voor de master |
-| `slave.yaml`  | Code voor een slave |
+| `slave.yaml` | Code voor een slave |
 
 Beide draaien op ESPHome.
 
@@ -30,7 +30,8 @@ Beide draaien op ESPHome.
 1. Zorg dat in Home Assistant de **Mosquitto broker**-add-on draait.
 2. Vul in `slave.yaml` het lokaalnummer in bij `slave_id` (bv. `"P320"`) en flash de slave.
 3. Vul in `master.yaml` alle lokalen in bij `slaves` (bv. `"P320,P321"`) en het IP-adres van Home Assistant bij `broker`. Flash de master.
-4. Verbind A, B en GND van alle nodes met elkaar.
+4. Verbind de master met een netwerkkabel met hetzelfde netwerk als Home Assistant.
+5. Verbind A, B en GND van alle nodes met elkaar.
 
 De lokalen verschijnen nu vanzelf in Home Assistant onder **Instellingen > Apparaten en diensten > MQTT**.
 
@@ -45,6 +46,5 @@ Het lokaalnummer moet in de slave en de master exact hetzelfde geschreven zijn.
 ## Werkt het niet?
 
 - **Een lokaal geeft "geen antwoord":** controleer de bedrading (A, B, GND) en het lokaalnummer.
-- **Geen data in Home Assistant:** klopt het IP-adres bij `broker` nog, en draait Mosquitto?
-- **ESP vindt de wifi niet:** de ESP werkt alleen op 2,4 GHz.
-- **Werkt via USB maar niet op externe voeding:** de spanning is te laag, minstens 5,0 V nodig.
+- **Geen data in Home Assistant:** klopt het IP-adres bij `broker` nog, zitten master en Home Assistant op hetzelfde netwerk, en draait Mosquitto?
+- **Ethernet van de master werkt niet op externe voeding:** de spanning is te laag, minstens 5,0 V nodig op de 5 V-pin.

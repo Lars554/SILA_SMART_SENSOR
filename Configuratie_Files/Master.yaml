@@ -1,5 +1,19 @@
-# Board: Generic ESP32-S3 Board (Generic)
-# Definition: definitions/boards/generic-esp32s3/manifest.yaml
+# Board: Waveshare ESP32-P4-Eth
+# Definition: definitions/boards/waveshare_esp32_p4_eth/manifest.yaml
+
+# ============================================================
+# MASTER (Waveshare ESP32-P4-ETH)
+# Vraagt de slaves om beurt uit via de RS-485-bus en stuurt de
+# data via ethernet en MQTT naar Home Assistant.
+#
+# Aan te passen:
+#   slaves  : lokalen op deze bus, exact gelijk aan slave_id in elke slave
+#   broker  : IP-adres van Home Assistant
+#
+# RS-485 (MAX3485): GPIO4 = RX (RO) | GPIO5 = TX (DI) | GPIO6 = DE/RE
+# Data in MQTT: gebouw/<lokaal>/state
+#   {"co2":616,"temp":22.1,"hum":45.3,"pres":true}
+# ============================================================
 
 substitutions:
   name: MasterX
@@ -28,26 +42,29 @@ esphome:
           }
           ESP_LOGI("rs485", "%d slave(s) geconfigureerd", (int) id(slave_ids).size());
 
-
 esp32:
-  variant: esp32s3
+  variant: esp32p4
+  engineering_sample: true
   framework:
     type: esp-idf
 
-logger:
-
 api:
+
 ota:
   - platform: esphome
 
-wifi:
-  ssid: !secret wifi_ssid
-  password: !secret wifi_password
-  ap:
-    ssid: MasterFull Fallback Hotspot
-    password: "p9PGi9fbn8Q2"
+ethernet:
+  clk:
+    mode: CLK_EXT_IN
+    pin: GPIO50
+  mdc_pin: GPIO31
+  mdio_pin: GPIO52
+  phy_addr: 1
+  power_pin: GPIO51
+  type: IP101
 
-captive_portal:
+logger:
+
 mqtt:
   id: mqtt_client
   broker: 10.127.38.145

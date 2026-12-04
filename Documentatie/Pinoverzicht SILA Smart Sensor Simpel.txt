@@ -1,0 +1,47 @@
+PINOVERZICHT SILA SMART SENSOR
+==============================
+
+SLAVE (ESP32-C6-DevKitC-1)
+--------------------------
+
+Gebruikt
+  J1-3   GPIO4    MAX3485 TX (DI)
+  J1-4   GPIO5    MAX3485 RX (RO)
+  J1-5   GPIO6    MAX3485 DE/RE
+  J1-9   GPIO8    SCD30 SCL
+  J3-11  GPIO9    SCD30 SDA
+  J3-10  GPIO18   mmWave TX
+  J3-9   GPIO19   mmWave RX
+
+Voeding
+  J1-1   3V3      +3,3 V
+  J1-14  5V       +5 V
+  J1-15  GND      GND
+
+Extra (naar buiten gebracht voor later)
+  J1-6   GPIO7
+  J1-12  GPIO2
+  J1-13  GPIO3
+  J3-4   GPIO15
+  J3-5   GPIO23
+  J3-6   GPIO22
+  J3-7   GPIO21
+  J3-8   GPIO20
+
+
+Let op
+  - GPIO8 en GPIO9 zijn strapping-pinnen.
+  - Op de DevKitC-1 zit de ingebouwde RGB-led op GPIO8 (= SCL): nakijken.
+
+
+MASTER (Waveshare ESP32-P4-ETH)
+-------------------------------
+
+Gebruikt
+  pin 12  GPIO4   MAX3485 TX (DI)
+  pin 11  GPIO5   MAX3485 RX (RO)
+  pin 10  GPIO6   MAX3485 DE/RE
+  intern  GPIO31, 50, 51, 52   Ethernet (niet voor iets anders gebruiken)
+
+Let op
+  - In de mastercode staat GPIO4 als RX en GPIO5 als TX: nakijken.

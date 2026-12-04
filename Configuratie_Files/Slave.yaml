@@ -1,22 +1,41 @@
-# Board: Generic ESP32-S3 Board (Generic)
-# Definition: definitions/boards/generic-esp32s3/manifest.yaml
+# Board: ESP32-C6-DevKitC-1-N8
+# Definition: definitions/boards/esp32-c6-devkitc-1/manifest.yaml
+
+# ============================================================
+# SLAVE (ESP32-C6-DevKitC-1)
+# Meet CO2, temperatuur en luchtvochtigheid (SCD30) en aanwezigheid
+# (mmWave SEN0609) en antwoordt op de bus als de master
+# "PULL <slave_id>" stuurt.
+#
+# Aan te passen: slave_id = nummer van het lokaal, exact gelijk
+# aan de lijst "slaves" in de master.
+#
+# Pinnen:
+#   RS-485 (MAX3485): GPIO4 = TX (DI)  J1-3 | GPIO5 = RX (RO)  J1-4
+#                     GPIO6 = DE/RE    J1-5
+#   SCD30:            GPIO8 = SCL      J1-9 | GPIO9 = SDA      J3-11
+#   mmWave:           GPIO18 = TX      J3-10 | GPIO19 = RX     J3-9
+#
+# De logger gebruikt de ingebouwde USB, zodat beide UARTs vrij
+# zijn voor de bus en de radar.
+# ============================================================
+
+substitutions:
+  name: slave1
+  slave_id: "P320"
 
 esphome:
-  name: slave1
-  friendly_name: slave1
+  name: ${name}
+  friendly_name: ${name}
 
 esp32:
-  variant: esp32s3
+  variant: esp32c6
   framework:
     type: esp-idf
 
-substitutions:
-  name: slave-p320
-  slave_id: "P320"
-
 logger:
   level: DEBUG
-  hardware_uart: UART0
+  hardware_uart: USB_SERIAL_JTAG
 
 # =============================
 # UART: RS-485-bus naar de master
@@ -25,20 +44,20 @@ uart:
   - id: rs485_uart
     baud_rate: 9600
     rx_pin:
-      number: GPIO17
+      number: GPIO5
       mode:
         input: true
         pullup: true
-    tx_pin: GPIO18
-    flow_control_pin: GPIO16
+    tx_pin: GPIO4
+    flow_control_pin: GPIO6
 
   # =============================
   # UART: SEN0609 C4001 mmWave-radar
-  # Radar TX → GPIO7 (RX) | Radar RX → GPIO6 (TX)
+  # Radar TX → GPIO19 (RX) | Radar RX → GPIO18 (TX)
   # =============================
   - id: c4001_uart
-    tx_pin: GPIO6
-    rx_pin: GPIO7
+    tx_pin: GPIO18
+    rx_pin: GPIO19
     baud_rate: 9600
     parity: NONE
     stop_bits: 1

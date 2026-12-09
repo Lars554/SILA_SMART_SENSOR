@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Sila_Smart_sensor_PCB.kicad_pro",
+    "filename": "Sila_Smart_sensor_PCB_Master.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -643,18 +643,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Sila_Smart_sensor_PCB.kicad_sch",
-        "name": "Sila_Smart_sensor_PCB",
+        "filename": "Sila_Smart_sensor_PCB_Master.kicad_sch",
+        "name": "Sila_Smart_sensor_PCB_Master",
         "uuid": "54e2e195-6054-48b0-92f4-55f0fe3c298c"
       }
     ],
-    "used_designators": "",
+    "used_designators": "H1-3",
     "variants": []
   },
   "sheets": [
     [
       "54e2e195-6054-48b0-92f4-55f0fe3c298c",
-      "Sila_Smart_sensor_PCB"
+      "Sila_Smart_sensor_PCB_Master"
     ]
   ],
   "text_variables": {},

@@ -152,7 +152,7 @@
 		(property ki_fp_filters "Sensirion*SCD4?*")
 		(path "/24e69545-60e1-4d10-88e8-697b19a01c37")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -742,7 +742,7 @@
 		)
 		(path "/81b38fce-4d6c-4beb-a72f-e43177b6c2ef")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -929,7 +929,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/101da3af-1b24-4bb0-8544-9c2762986008")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1109,7 +1109,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/43ffcef8-60df-4af0-8471-357c3f0227d6")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1530,7 +1530,7 @@
 		)
 		(path "/9d27c709-29e1-4a6c-b609-795f008b5614")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1725,7 +1725,7 @@
 		)
 		(path "/063ddf94-658c-4076-b19d-a6a4eddb1649")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2611,7 +2611,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a165026d-a830-4642-b4d4-fd4600a96c0e")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2885,7 +2885,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d90c76c8-ea70-47de-a098-d073833bb303")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3065,7 +3065,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/2b084190-c2ce-4c69-af7a-a8e9ca2162f3")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3445,7 +3445,7 @@
 		)
 		(path "/37c165ad-f6ad-486c-a83d-a375bb5a25f1")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3662,7 +3662,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/94538662-a02e-44e5-a3d6-d0e93e989e35")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3905,7 +3905,7 @@
 		)
 		(path "/5b7d7de0-d2b2-4aa1-a676-192e4295ff76")
 		(sheetname "/")
-		(sheetfile "Sila_Smart_sensor_PCB.kicad_sch")
+		(sheetfile "Sila_Smart_sensor_PCB_Old.kicad_sch")
 		(units
 			(unit
 				(name "A")

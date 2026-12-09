@@ -5026,7 +5026,7 @@
 			(uuid "083c6f77-d6df-4d5e-aaa1-64af7ba4c869")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "U4")
 					(unit 1)
@@ -5108,7 +5108,7 @@
 			(uuid "fb1df5b7-ece0-4057-9a72-edc00f3971b1")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "R1")
 					(unit 1)
@@ -5186,7 +5186,7 @@
 			(uuid "a43a05a1-8eaf-478b-97ef-3b3bd9a81123")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR016")
 					(unit 1)
@@ -5283,7 +5283,7 @@
 			(uuid "95051f26-e724-4e4a-86dd-691ba87d1ceb")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "U6")
 					(unit 1)
@@ -5393,7 +5393,7 @@
 			(uuid "67a33678-7d04-420f-a669-483e5f415238")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "J3")
 					(unit 1)
@@ -5472,7 +5472,7 @@
 			(uuid "0cf1ac36-51bf-44d0-86d8-f4534226a8a7")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR017")
 					(unit 1)
@@ -5569,7 +5569,7 @@
 			(uuid "d943920d-6623-41e5-b276-b09f1c5c3b94")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "U1")
 					(unit 1)
@@ -5648,7 +5648,7 @@
 			(uuid "c2abb9eb-2f5f-4147-90f7-e7ed928c7b57")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR023")
 					(unit 1)
@@ -5734,7 +5734,7 @@
 			(uuid "491378b1-5c91-48ca-89c5-9fa684877672")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "J1")
 					(unit 1)
@@ -5812,7 +5812,7 @@
 			(uuid "7f1b0949-e200-493e-a96a-27ae851ae97d")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR04")
 					(unit 1)
@@ -5891,7 +5891,7 @@
 			(uuid "96a26c82-ebae-4c52-a11a-3915936d3f78")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR08")
 					(unit 1)
@@ -6160,7 +6160,7 @@
 			(uuid "89f6066d-eafa-4e68-858f-a489caf913a5")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "U5")
 					(unit 1)
@@ -6239,7 +6239,7 @@
 			(uuid "6e3647c7-f2c2-4c78-84cf-b716debe978c")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR024")
 					(unit 1)
@@ -6318,7 +6318,7 @@
 			(uuid "406aa5a3-94b7-4874-88eb-1a423c1b0731")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR019")
 					(unit 1)
@@ -6397,7 +6397,7 @@
 			(uuid "673d65da-f21c-4c90-8c57-ead64269465f")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR025")
 					(unit 1)
@@ -6475,7 +6475,7 @@
 			(uuid "d156f8c9-5b19-4dea-b5e9-94111441566f")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR05")
 					(unit 1)
@@ -6554,7 +6554,7 @@
 			(uuid "13bed133-5852-4993-a9c5-0c7da27c6261")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR022")
 					(unit 1)
@@ -6633,7 +6633,7 @@
 			(uuid "c5415289-e5c3-4133-8b23-d47cd87d69d7")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR09")
 					(unit 1)
@@ -6733,7 +6733,7 @@
 			(uuid "b1d9571e-35be-4e27-b1bb-328b91f2a69e")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "U3")
 					(unit 1)
@@ -6811,7 +6811,7 @@
 			(uuid "5c5faf38-a62f-4d14-b078-5c3e2263d9e2")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR011")
 					(unit 1)
@@ -6889,7 +6889,7 @@
 			(uuid "a8cea34f-0a01-4e0b-8428-c9cbaf2e67b8")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR06")
 					(unit 1)
@@ -6969,7 +6969,7 @@
 			(uuid "3ab77daa-6806-403e-ba88-87785523f685")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "R2")
 					(unit 1)
@@ -7047,7 +7047,7 @@
 			(uuid "848dd1c5-bbad-4089-a21b-6fa059cad1f8")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR010")
 					(unit 1)
@@ -7132,7 +7132,7 @@
 			(uuid "fe21fd60-d65b-4780-bc27-d3fb8bd3e168")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "U2")
 					(unit 1)
@@ -7221,7 +7221,7 @@
 			(uuid "411a71d2-147e-4d1f-98cd-d10358f3bd0f")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "J2")
 					(unit 1)
@@ -7300,7 +7300,7 @@
 			(uuid "9e34212a-1320-404a-8d69-939d238c6637")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR013")
 					(unit 1)
@@ -7379,7 +7379,7 @@
 			(uuid "466e01e0-f33e-40ef-82ba-2d650535a613")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR018")
 					(unit 1)
@@ -7457,7 +7457,7 @@
 			(uuid "8968162f-9e47-45a8-a67b-d0f6a70040fd")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR015")
 					(unit 1)
@@ -7535,7 +7535,7 @@
 			(uuid "0968c438-0267-4768-a846-0ee65ad6c425")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR02")
 					(unit 1)
@@ -7614,7 +7614,7 @@
 			(uuid "0f5cadef-398b-4aa8-a1c1-8b7ef8dd84ec")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR026")
 					(unit 1)
@@ -7693,7 +7693,7 @@
 			(uuid "895ca17c-3f9b-428d-9163-5b944c3dbebd")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR021")
 					(unit 1)
@@ -7773,7 +7773,7 @@
 			(uuid "dbea0219-8f58-4aad-a41d-eda5894636aa")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "R3")
 					(unit 1)
@@ -7851,7 +7851,7 @@
 			(uuid "e163f71e-0c2f-42a4-aae3-c488c174e19c")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR01")
 					(unit 1)
@@ -7929,7 +7929,7 @@
 			(uuid "e7996ea3-fba9-4f99-b647-c2bc86c6e1f5")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR03")
 					(unit 1)
@@ -8008,7 +8008,7 @@
 			(uuid "ca017339-e885-41b8-a12d-72ea0a87263a")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR014")
 					(unit 1)
@@ -8087,7 +8087,7 @@
 			(uuid "5c8cf80c-4833-4c43-b224-cab7643b44e6")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR07")
 					(unit 1)
@@ -8166,7 +8166,7 @@
 			(uuid "3d45a828-c724-4386-9fa4-908cf1bfc4f2")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR020")
 					(unit 1)
@@ -8245,7 +8245,7 @@
 			(uuid "9e7fb916-a75b-40dc-886f-40ca3f6a92db")
 		)
 		(instances
-			(project "Sila_Smart_sensor_PCB"
+			(project "Sila_Smart_sensor_PCB_Old"
 				(path "/54e2e195-6054-48b0-92f4-55f0fe3c298c"
 					(reference "#PWR012")
 					(unit 1)

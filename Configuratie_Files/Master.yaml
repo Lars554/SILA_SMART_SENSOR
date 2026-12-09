@@ -67,9 +67,9 @@ logger:
 
 mqtt:
   id: mqtt_client
-  broker: 10.127.38.145
-  username: mqtt_user
-  password: mqtt_user
+  broker: 
+  username: 
+  password: 
 
 uart:
   - id: rs485_uart

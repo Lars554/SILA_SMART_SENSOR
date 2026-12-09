@@ -31,7 +31,7 @@ Beide draaien op ESPHome.
 2. Vul in `slave.yaml` het lokaalnummer in bij `slave_id` (bv. `"P320"`) en flash de slave.
 3. Vul in `master.yaml` alle lokalen in bij `slaves` (bv. `"P320,P321"`) en het IP-adres van Home Assistant bij `broker`. Flash de master.
 4. Verbind de master met een netwerkkabel met hetzelfde netwerk als Home Assistant.
-5. Verbind A, B en GND van alle nodes met elkaar.
+5. Verbind A, B, GND en 24V van alle nodes met elkaar.
 
 De lokalen verschijnen nu vanzelf in Home Assistant onder **Instellingen > Apparaten en diensten > MQTT**.
 

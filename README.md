@@ -45,6 +45,6 @@ Het lokaalnummer moet in de slave en de master exact hetzelfde geschreven zijn.
 
 ## Werkt het niet?
 
-- **Een lokaal geeft "geen antwoord":** controleer de bedrading (A, B, GND) en het lokaalnummer.
+- **Een lokaal geeft "geen antwoord":** controleer de bedrading (A, B, GND, 24V) en het lokaalnummer.
 - **Geen data in Home Assistant:** klopt het IP-adres bij `broker` nog, zitten master en Home Assistant op hetzelfde netwerk, en draait Mosquitto?
-- **Ethernet van de master werkt niet op externe voeding:** de spanning is te laag, minstens 5,0 V nodig op de 5 V-pin.
+- **Ethernet van de master werkt niet door externe voeding:** de spanning is te laag, minstens 5,0 V nodig op de 5 V-pin dus bekijk de conecties. 
